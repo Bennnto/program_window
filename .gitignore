@@ -1,0 +1,12 @@
+# Python cache & venv
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# PyInstaller build outputs
+build/
+dist/
+
+# Output test files
+*.pdf
